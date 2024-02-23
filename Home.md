@@ -25,7 +25,7 @@
 Make sure when cloning to recurese submodule to ensure ipv8 gets pulled to.
 
 ```bash
-git clone --recurse-submodules-submodules <REPO-NAME>
+git clone --recurse-submodules-submodules <REPO-URL>
 ```
 
 cd into the created directory
