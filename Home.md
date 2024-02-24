@@ -17,8 +17,6 @@
    ```bash
    git pull upstream master
    ```
-   
-   
 
 ## Cloning
 
@@ -110,3 +108,11 @@ TODO
 # Adding a new submodule to the TrustChain Super App
 
 See: https://github.com/JopSchaap/trustchain-superapp/blob/master/doc/AppTutorial.md
+
+## Creating a fragment
+
+Right click your sub-module and go to 
+
+> new -> fragment
+
+and select one from the list.
