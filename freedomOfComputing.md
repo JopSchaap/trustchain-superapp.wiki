@@ -1,3 +1,6 @@
+An example APK that is known to work on android api 27,30 can be found at the following link: https://github.com/JopSchaap/temp-project, Download the APK using this link: https://github.com/JopSchaap/temp-project/releases/download/v0/my-special.apk
+
+
 * `nl.tudelft.trustchain.FOC`
   
   * `.comunity`
