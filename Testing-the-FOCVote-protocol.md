@@ -15,4 +15,4 @@ To place a large number of votes one can place the following code in `FOCVoteTra
 
 Here you can replace `RANDOM_NUMBER_OF_VOTES` with the number of votes you want to create, or specify this constant somewhere in `FOCVoteTracker`
 
-> Please note that this way of adding votes does not send push requests!
+> Please note that this way of adding votes does not send push messages!
